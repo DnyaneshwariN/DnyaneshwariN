@@ -1,3 +1,8 @@
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=2000&pause=1000&color=00FFFF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Dnyaneshwari+Nalage;Web+Developer+%7C;Learning+ML+%E2%9A%9B%EF%B8%8F" alt="Typing Intro" />
+</h1>
+
+
 # 💫 About Me:
 🔭 I’m currently working on: Building practical full-stack web applications<br><br>👯 I’m looking to collaborate on: Innovative web development and AI projects<br><br>🤝 I’m looking for help with: Backend architecture and cloud deployment<br><br>🌱 I’m currently learning: React, Node.js, Data Structures & Algorithms, and Machine Learning<br><br>💬 Ask me about: Web Development, C++, Python, SQL, and Git<br><br>⚡ Fun fact: I believe the best way to learn programming is by building real-world projects.
 
